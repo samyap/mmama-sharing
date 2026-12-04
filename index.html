@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MMama Sharing | Handpicked Shopee Finds for Busy Mums in Malaysia</title>
+<meta name="description" content="MMama Sharing: handpicked Shopee finds for busy mums. Growing-up milk, infant formula and baby accessories with real photos, expiry dates and best value per tin. Some links are affiliate links.">
+<meta name="keywords" content="MMama Sharing, Shopee baby finds, NANKID OPTIPRO, NAN, Novalac, Lactogen, milk storage bag, mummy shopping Malaysia">
+<meta property="og:title" content="MMama Sharing — Smart Finds · Great Deals · Happy Mummies">
+<meta property="og:description" content="Handpicked Shopee finds for busy mums.">
+<meta property="og:image" content="assets/p/10.webp">
+<meta name="theme-color" content="#b49c86">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&family=Lato:wght@400;700&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--tau:#b49c86;--tau2:#cdb9a6;--sand:#f6f3ef;--sand2:#efe8e0;--ink:#2f2a26;--muted:#7b716a;--line:#e6ddd4;--rose:#d98b7a;--sale:#c0574a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:'Lato','Noto Sans SC',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1200px,92%);margin:0 auto}
+h1,h2,h3{font-family:'Raleway',sans-serif;font-weight:500;letter-spacing:.01em}
+.kick{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--tau)}
+.btn{display:inline-block;background:var(--tau);color:#fff;padding:13px 32px;border-radius:999px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;transition:background .3s,transform .3s}
+.btn:hover{background:var(--ink);transform:translateY(-2px)}
+
+/* announcement */
+.ann{background:var(--tau);color:#fff;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;text-align:center;padding:9px 40px;position:relative;overflow:hidden;height:34px}
+.ann span{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:translateY(100%);transition:all .6s}
+.ann span.on{opacity:1;transform:none}
+
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:'Raleway';font-weight:600;font-size:1.3rem;letter-spacing:.18em;color:var(--tau)}
+.logo b{color:var(--ink);font-weight:600}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.nav ul a:hover{color:var(--tau)}
+.nav .srch{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.nav .srch input{border:0;outline:0;font:400 .85rem 'Lato';width:150px;background:none}
+.burger{display:none;background:none;border:0;font-size:1.5rem;cursor:pointer;color:var(--ink)}
+
+/* hero */
+.hero{background:var(--sand);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:min(78vh,640px)}
+.hero .txt{padding:60px 0}
+.hero h1{font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.12;margin:14px 0 18px;color:#3b332d}
+.hero p{color:var(--muted);max-width:460px;margin-bottom:28px}
+.hero .ph{position:relative;align-self:stretch;display:flex;align-items:flex-end;justify-content:center}
+.hero .ph::before{content:"";position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:var(--sand2);bottom:8%;left:12%;animation:breathe 9s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.05)}}
+.hero .ph img{position:relative;width:86%;animation:rise 1.3s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}}
+.stickers{position:absolute;inset:0;pointer-events:none}
+.stk{position:absolute;background:#fff;border-radius:999px;padding:9px 16px;font-size:.78rem;font-weight:700;box-shadow:0 10px 24px -12px rgba(47,42,38,.35);animation:bob 5s ease-in-out infinite}
+.stk.s1{top:16%;left:4%}.stk.s2{top:40%;right:0;animation-delay:-1.7s}.stk.s3{bottom:12%;left:8%;animation-delay:-3.4s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+
+/* trust row */
+.trust{border-bottom:1px solid var(--line);overflow:hidden;padding:22px 0;white-space:nowrap}
+.trust .t{display:inline-flex;gap:60px;animation:mq 36s linear infinite;font-family:'Raleway';font-weight:600;color:var(--tau);letter-spacing:.08em}
+.trust .t span::before{content:"✿";margin-right:14px;color:var(--tau2)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* collections */
+.cols{padding:80px 0 40px}
+.cols h2,.shop h2,.how h2,.faq h2{text-align:center;font-size:clamp(1.8rem,3.4vw,2.5rem);margin-bottom:8px}
+.sub{text-align:center;color:var(--muted);margin-bottom:36px}
+.cgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ctile{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--sand);cursor:pointer;border-radius:4px}
+.ctile img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.ctile:hover img{transform:scale(1.07)}
+.ctile::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(47,42,38,.45))}
+.ctile .lab{position:absolute;right:14px;bottom:14px;z-index:2;background:rgba(180,156,134,.92);color:#fff;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;padding:9px 14px}
+.ctile .age{position:absolute;left:14px;top:14px;z-index:2;background:#fff;border-radius:999px;font-size:.72rem;font-weight:700;padding:5px 12px}
+
+/* shop */
+.shop{padding:60px 0 80px}
+.tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tabs button{border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 20px;border-radius:999px;font:700 .74rem 'Lato';letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:all .3s}
+.tabs button.on,.tabs button:hover{background:var(--tau);border-color:var(--tau);color:#fff}
+.tabs button small{opacity:.7;margin-left:4px}
+.notice{max-width:820px;margin:0 auto 26px;background:var(--sand);border-left:3px solid var(--tau);padding:14px 18px;font-size:.88rem;color:#5a4f47;display:none}
+.notice.on{display:block}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 22px}
+.prod{display:flex;flex-direction:column}
+.prod.hide{display:none}
+.prod .ph{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--sand);border-radius:4px;cursor:pointer}
+.prod .ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.prod:hover .ph img{transform:scale(1.06)}
+.badges{position:absolute;left:10px;top:10px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.badges span{font-size:.66rem;font-weight:700;letter-spacing:.04em;padding:4px 9px;border-radius:999px;background:#fff}
+.badges .off{background:var(--sale);color:#fff}
+.badges .best{background:var(--ink);color:#fff}
+.prod h3{font-family:'Lato';font-size:.95rem;font-weight:700;margin:14px 0 4px;line-height:1.35;text-align:center}
+.prod .meta{text-align:center;font-size:.8rem;color:var(--muted)}
+.prod .pr{text-align:center;margin:6px 0 2px}
+.prod .pr b{color:var(--sale);font-size:1.05rem}
+.prod .pr s{color:#a89d95;font-size:.85rem;margin-left:6px}
+.prod .unit{text-align:center;font-size:.76rem;color:var(--tau);font-weight:700}
+.prod .buy{margin-top:12px;text-align:center;border:1px solid var(--tau);color:var(--tau);padding:11px;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;transition:all .3s}
+.prod .buy:hover{background:var(--tau);color:#fff}
+.empty{text-align:center;color:var(--muted);padding:40px 0;display:none}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:100;background:rgba(47,42,38,.5);display:none;align-items:center;justify-content:center;padding:18px}
+.modal.on{display:flex}
+.box{background:#fff;max-width:860px;width:100%;display:grid;grid-template-columns:1fr 1fr;position:relative;max-height:92vh;overflow:auto;animation:pop .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(16px)}}
+.box img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+.box .in{padding:30px 28px}
+.box h3{font-size:1.4rem;line-height:1.25;margin-bottom:8px}
+.box ul{margin:14px 0 18px 18px;color:#4d443e;font-size:.92rem}
+.box li{margin:4px 0}
+.box .warn{font-size:.82rem;background:var(--sand);padding:10px 12px;margin-bottom:16px;color:#5a4f47}
+.box .x{position:absolute;right:10px;top:10px;background:#fff;border:1px solid var(--line);border-radius:50%;width:34px;height:34px;cursor:pointer}
+
+/* how */
+.how{background:var(--sand);padding:80px 0}
+.hgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:30px}
+.hgrid div{background:#fff;padding:30px 26px;text-align:center;border-radius:4px}
+.hgrid .ic{font-size:2rem;margin-bottom:10px}
+.hgrid h3{font-size:1.15rem;margin-bottom:6px;font-weight:600}
+.hgrid p{color:var(--muted);font-size:.92rem}
+.soon{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:34px}
+.soon span{border:1px dashed var(--tau2);color:var(--muted);border-radius:999px;padding:7px 14px;font-size:.8rem}
+
+/* faq */
+.faq{padding:80px 0}
+.fl{max-width:780px;margin:30px auto 0}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:18px 0;display:flex;justify-content:space-between;gap:16px;font-weight:700}
+summary::-webkit-details-marker{display:none}
+summary i{font-style:normal;color:var(--tau);font-size:1.3rem;transition:transform .3s}
+details[open] summary i{transform:rotate(45deg)}
+details p{color:var(--muted);padding:0 30px 18px 0}
+
+footer{background:var(--ink);color:#d9d0c8;padding:50px 0 24px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h4{font-family:'Raleway';color:#fff;font-weight:600;margin-bottom:10px;letter-spacing:.08em}
+footer p,footer li{font-size:.88rem}
+footer li{list-style:none;margin:5px 0}
+footer a:hover{color:var(--tau2)}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:16px;font-size:.76rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;opacity:.8}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .pgrid{grid-template-columns:repeat(3,1fr)}
+  .cgrid{grid-template-columns:repeat(2,1fr)}
+  .nav ul{position:fixed;inset:104px 0 auto;flex-direction:column;gap:0;background:#fff;display:none;border-bottom:1px solid var(--line)}
+  .nav ul.open{display:flex}.nav ul a{display:block;padding:16px 5%}
+  .burger{display:block}.nav .srch{display:none}
+}
+@media (max-width:700px){
+  .hero-grid{grid-template-columns:1fr;min-height:0}
+  .hero .txt{padding:46px 0 10px;text-align:center}.hero p{margin:0 auto 24px}
+  .hero .ph{height:340px}
+  .pgrid{grid-template-columns:repeat(2,1fr);gap:22px 12px}
+  .hgrid,.fg{grid-template-columns:1fr}
+  .box{grid-template-columns:1fr}
+  .box img{aspect-ratio:4/3}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="ann" aria-live="polite"><span class="on">Smart finds · Great deals · Happy mummies</span><span>Real photos · Checked expiry dates</span><span>Shop safely on Shopee</span></div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">MMAMA <b>SHARING</b></a>
+    <ul id="menu">
+      <li><a href="#shop" data-go="0-12">0–12 Months</a></li>
+      <li><a href="#shop" data-go="1">1+ Years</a></li>
+      <li><a href="#shop" data-go="4">4+ Years</a></li>
+      <li><a href="#shop" data-go="acc">Accessories</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <label class="srch"><span aria-hidden="true">⌕</span><input id="q" type="search" placeholder="Search e.g. NANKID" aria-label="Search products"></label>
+    <button class="burger" aria-label="Menu" onclick="menu.classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="txt">
+      <div class="kick rv">Handpicked Shopee finds</div>
+      <h1 class="rv">Smart finds for<br>busy mummies</h1>
+      <p class="rv">We search, compare and share the good stuff, so you can shop without endless scrolling. Real photos, expiry dates and best value per tin, all in one place.</p>
+      <a class="btn rv" href="#shop">Shop the finds</a>
+    </div>
+    <div class="ph">
+      <img src="assets/hero.webp" alt="Mother and child shopping online together">
+      <div class="stickers" aria-hidden="true"><span class="stk s1">📸 Real photos</span><span class="stk s2">📅 Expiry checked</span><span class="stk s3">💰 Best value / tin</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="trust" aria-hidden="true"><div class="t"><span>Smart Finds</span><span>Great Deals</span><span>Happy Mummies</span><span>Real Photos</span><span>Checked Expiry</span><span>Shop on Shopee</span><span>Smart Finds</span><span>Great Deals</span><span>Happy Mummies</span><span>Real Photos</span><span>Checked Expiry</span><span>Shop on Shopee</span></div></div>
+
+<section class="cols">
+  <div class="wrap">
+    <h2 class="rv">Shop by stage</h2>
+    <p class="sub rv">Pick your little one's stage to see what fits.</p>
+    <div class="cgrid">
+      <div class="ctile rv" data-go="0-12"><img src="assets/p/01.webp" alt="" loading="lazy"><span class="age">0–12 months</span><span class="lab">Shop infant</span></div>
+      <div class="ctile rv" data-go="1"><img src="assets/p/07.webp" alt="" loading="lazy"><span class="age">1+ years</span><span class="lab">Shop growing-up</span></div>
+      <div class="ctile rv" data-go="4"><img src="assets/p/14.webp" alt="" loading="lazy"><span class="age">4+ years</span><span class="lab">Shop kids</span></div>
+      <div class="ctile rv" data-go="acc"><img src="assets/p/16.webp" alt="" loading="lazy"><span class="age">All ages</span><span class="lab">Shop accessories</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="wrap">
+    <h2 class="rv">Featured finds</h2>
+    <p class="sub rv">Tap a product for details. Prices are from Shopee and may change.</p>
+    <div class="tabs" id="tabs" role="group" aria-label="Filter by stage">
+      <button class="on" data-f="all">All</button>
+      <button data-f="0-12">0–12 Months</button>
+      <button data-f="1">1+ Years</button>
+      <button data-f="4">4+ Years</button>
+      <button data-f="acc">Accessories</button>
+    </div>
+    <div class="notice" id="notice"><b>Important notice:</b> Breast milk is the best food for babies. Infant formula should only be used on the advice of a doctor or healthcare professional, especially for allergy, intolerance or reflux concerns.</div>
+    <div class="pgrid" id="grid"></div>
+    <p class="empty" id="empty">No products match your search.</p>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <h2 class="rv">How MMama Sharing works</h2>
+    <div class="hgrid">
+      <div class="rv"><div class="ic">🔎</div><h3>We search</h3><p>We look through Shopee listings so you don't have to.</p></div>
+      <div class="rv"><div class="ic">📸</div><h3>We check</h3><p>Real photos, expiry dates and price per tin, so you can compare quickly.</p></div>
+      <div class="rv"><div class="ic">🛍️</div><h3>You shop</h3><p>Tap "Buy on Shopee" and check out safely in the Shopee app.</p></div>
+    </div>
+    <p class="sub rv" style="margin:34px 0 0">More categories coming soon</p>
+    <div class="soon rv"><span>Home &amp; Living</span><span>Beauty &amp; Personal Care</span><span>Fashion &amp; Accessories</span><span>Kitchen &amp; Household</span><span>Trending &amp; Viral Finds</span><span>Deals &amp; Promotions</span></div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2 class="rv">Frequently asked questions</h2>
+    <div class="fl" id="fl"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><h4>MMAMA SHARING</h4><p>Handpicked Shopee finds for busy mums: smart finds, great deals, happy mummies.</p></div>
+      <div><h4>Shop</h4><ul><li><a href="#shop" data-go="0-12">0–12 Months</a></li><li><a href="#shop" data-go="1">1+ Years</a></li><li><a href="#shop" data-go="4">4+ Years</a></li><li><a href="#shop" data-go="acc">Accessories</a></li></ul></div>
+      <div><h4>Good to know</h4><p><b>Affiliate disclosure:</b> some links are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you. Prices and stock are set by Shopee sellers and may change.</p></div>
+    </div>
+    <div class="copy"><div>© <span id="yr">2026</span> MMama Sharing</div><div>Website by <a href="https://midzone.lifestyle/" target="_blank" rel="noopener" style="color:var(--tau2)">Midzone Lifestyle</a></div></div>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="box"><button class="x" id="mx" aria-label="Close">✕</button><img id="mi" alt=""><div class="in"><div class="kick" id="mk"></div><h3 id="mt"></h3><div class="pr" id="mp" style="text-align:left"></div><div class="unit" id="mu" style="text-align:left"></div><ul id="ml"></ul><div class="warn" id="mw"></div><a class="btn" id="mb" target="_blank" rel="noopener sponsored">Buy on Shopee</a></div></div></div>
+
+<script>
+const P=[
+ {n:'NAN TC Infant Formula 400g',s:'0-12',age:'0–12 months',p:60.50,u:'https://s.shopee.com.my/7KxIt9IOVp',f:['Partially hydrolysed protein','2\'-FL, L. reuteri, DHA/ARA'],w:'Not for diagnosed cow\'s milk allergy or certain metabolic conditions. Not the sole food after 6 months.'},
+ {n:'NAN Lactose Free Infant Formula 400g',s:'0-12',age:'0–12 months',p:32.50,exp:'Mar 2027',u:'https://s.shopee.com.my/9peeKUx8Aa',f:['Lactose-free, rice-based','DHA/ARA, nucleotides, vitamins & minerals'],w:'Special medical formula: use under healthcare advice. Taste may differ.'},
+ {n:'Novalac NovaRice (Cow\'s Milk Free) 400g/800g',s:'0-12',age:'0–12 months',p:93.50,u:'https://s.shopee.com.my/1gIwbhweEz',f:['Cow\'s milk free, lactose free','Rice-based'],w:'Specialist formula: use under healthcare advice. Taste may differ.'},
+ {n:'Novalac Step 1 Infant Formula 400g/800g',s:'0-12',age:'0–12 months',p:47.50,u:'https://s.shopee.com.my/5fp5NSW11W',f:['Imported from Europe, made with fresh milk','Vitamins, minerals and brain-development nutrients'],w:'Not for milk allergy or lactose intolerance. Not hydrolysed.'},
+ {n:'LACTOGEN Step 1 Infant Formula 1.3kg',s:'0-12',age:'0–12 months',p:55.55,exp:'Apr 2027',u:'https://s.shopee.com.my/7fa9lUSiLW',f:['L. reuteri, calcium, iron, DHA/ARA','Regular milk formula'],w:'Not hydrolysed; not for allergy or lactose intolerance.'},
+ {n:'Novalac AR Infant Formula 800g',s:'0-12',age:'0–12 months',p:124.00,u:'https://s.shopee.com.my/6q12m9ACHP',f:['Anti-regurgitation, thickened with corn starch','May need a wider-hole teat'],w:'Contains milk and lactose. Use under healthcare advice for reflux.'},
+ {n:'NANKID OPTIPRO HA 3 800g',s:'1',age:'1+ years',p:88.37,o:94.90,tins:1,g:'ha3',exp:'Sep 2027',u:'https://s.shopee.com.my/905XHghron',f:['Partially hydrolysed protein','Probiotic B. lactis, DHA/ARA'],w:'Not a substitute for extensively hydrolysed formula for severe allergy. May taste slightly bitter.'},
+ {n:'NANKID OPTIPRO HA 3 (800g × 2)',s:'1',age:'1+ years',p:174.42,o:189.80,tins:2,g:'ha3',exp:'Nov 2027',u:'https://s.shopee.com.my/8AWQHDle2r',f:['Two-pack of NANKID OPTIPRO HA 3'],w:'Not a substitute for extensively hydrolysed formula for severe allergy.'},
+ {n:'NANKID OPTIPRO HA 3 (800g × 6)',s:'1',age:'1+ years',p:480.62,o:569.40,tins:6,g:'ha3',exp:'Nov 2027',u:'https://s.shopee.com.my/4LJhV6gxRW',f:['Six-pack of NANKID OPTIPRO HA 3'],w:'Not a substitute for extensively hydrolysed formula for severe allergy.'},
+ {n:'NANKID OPTIPRO Step 3 1.2kg',s:'1',age:'1–3 years',p:96.88,o:109.00,tins:1,g:'s3',exp:'Apr 2027',u:'https://s.shopee.com.my/1BMfxBIdlC',f:['Optimised protein (not hydrolysed)','2\'-FL, B. lactis, DHA/ARA, 0% added sucrose'],w:'Contains lactose.'},
+ {n:'NANKID OPTIPRO Step 3 (1.2kg × 3)',s:'1',age:'1–3 years',p:284.66,o:311.40,tins:3,g:'s3',exp:'Jul 2027',u:'https://s.shopee.com.my/1BMfxBIdlC',f:['Three-pack of NANKID OPTIPRO Step 3'],w:'Contains lactose.'},
+ {n:'NANKID OPTIPRO Step 3 (1.2kg × 6)',s:'1',age:'1–3 years',p:598.81,o:654.00,tins:6,g:'s3',exp:'Jul 2027',u:'https://s.shopee.com.my/3LRAXlYQOP',f:['Six-pack of NANKID OPTIPRO Step 3'],w:'Contains lactose.'},
+ {n:'NANKID OPTIPRO Step 4 1.2kg',s:'4',age:'4+ years',p:93.95,o:105.50,tins:1,g:'s4',exp:'Sep 2026',u:'https://s.shopee.com.my/5fp5LNex8s',f:['Optimised protein (not hydrolysed)','Probiotic, DHA/ARA, 0% added sucrose'],w:'Contains lactose.'},
+ {n:'NANKID OPTIPRO Step 4 (1.2kg × 3)',s:'4',age:'4+ years',p:279.13,o:316.50,tins:3,g:'s4',u:'https://s.shopee.com.my/7ptZvJcFNY',f:['Three-pack of NANKID OPTIPRO Step 4'],w:'Contains lactose.'},
+ {n:'NANKID OPTIPRO Step 4 (1.2kg × 6)',s:'4',age:'4+ years',p:578.88,o:633.00,tins:6,g:'s4',u:'https://s.shopee.com.my/7ptZvJcFNY',f:['Six-pack of NANKID OPTIPRO Step 4'],w:'Contains lactose.'},
+ {n:'Gulicola 20pcs Milk Storage Bags',s:'acc',age:'All ages',p:6.86,o:13.33,u:'https://s.shopee.com.my/2gBTmi4Qc9',f:['BPA-free, gamma-sterilised','Leak-proof seal, 50g each'],w:'Single-use. Handle carefully: bags can be punctured or crushed.'}
+];
+// best value per tin within each product group
+const best={};P.forEach(x=>{if(x.g){const per=x.p/x.tins;if(!best[x.g]||per<best[x.g])best[x.g]=per}});
+const rm=v=>'RM '+v.toFixed(2);
+const isInfant=x=>x.s==='0-12';
+document.getElementById('grid').innerHTML=P.map((x,i)=>{
+  const off=x.o&&!isInfant(x)?Math.round((1-x.p/x.o)*100):0;
+  const per=x.g&&x.tins>1?x.p/x.tins:null;
+  const isBest=x.g&&Math.abs(x.p/x.tins-best[x.g])<0.01&&x.tins>1;
+  const b=[off?`<span class="off">-${off}%</span>`:'',isBest?'<span class="best">Best value</span>':'',x.exp?`<span>Exp ${x.exp}+</span>`:''].join('');
+  return `<article class="prod rv" data-s="${x.s}" data-i="${i}" data-n="${x.n.toLowerCase()}">
+   <div class="ph" data-i="${i}"><img src="assets/p/${String(i+1).padStart(2,'0')}.webp" alt="${x.n}" loading="lazy"><div class="badges">${b}</div></div>
+   <h3>${x.n}</h3><div class="meta">${x.age}</div>
+   <div class="pr"><b>${rm(x.p)}</b>${x.o&&!isInfant(x)?`<s>${rm(x.o)}</s>`:''}</div>
+   ${per?`<div class="unit">${rm(per)} per tin</div>`:''}
+   <a class="buy" href="${x.u}" target="_blank" rel="noopener sponsored">Buy on Shopee</a></article>`}).join('');
+// filtering
+let cur='all';
+function apply(){const q=document.getElementById('q').value.trim().toLowerCase();let n=0;
+  document.querySelectorAll('.prod').forEach(p=>{const ok=(cur==='all'||p.dataset.s===cur)&&(!q||p.dataset.n.includes(q));p.classList.toggle('hide',!ok);if(ok){n++;p.classList.add('in')}});
+  document.getElementById('empty').style.display=n?'none':'block';
+  document.getElementById('notice').classList.toggle('on',cur==='all'||cur==='0-12')}
+function go(f){cur=f;document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.f===f));apply()}
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>go(b.dataset.f));
+document.querySelectorAll('[data-go]').forEach(el=>el.addEventListener('click',()=>{go(el.dataset.go);document.getElementById('shop').scrollIntoView({behavior:'smooth'});menu.classList.remove('open')}));
+document.getElementById('q').addEventListener('input',()=>{if(cur!=='all')go('all');else apply();});
+document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')document.getElementById('shop').scrollIntoView({behavior:'smooth'})});
+// modal
+const M=document.getElementById('modal');
+document.getElementById('grid').addEventListener('click',e=>{const t=e.target.closest('.ph');if(!t)return;const x=P[+t.dataset.i],i=+t.dataset.i;
+  document.getElementById('mi').src=`assets/p/${String(i+1).padStart(2,'0')}.webp`;document.getElementById('mi').alt=x.n;
+  document.getElementById('mk').textContent=x.age+(x.exp?` · Exp ${x.exp} & later`:'');
+  document.getElementById('mt').textContent=x.n;
+  document.getElementById('mp').innerHTML=`<b>${rm(x.p)}</b>`+(x.o&&!isInfant(x)?`<s>${rm(x.o)}</s>`:'');
+  document.getElementById('mu').textContent=x.g&&x.tins>1?`${rm(x.p/x.tins)} per tin`:'';
+  document.getElementById('ml').innerHTML=x.f.map(s=>`<li>${s}</li>`).join('');
+  document.getElementById('mw').innerHTML=(isInfant(x)?'<b>Breast milk is the best food for babies.</b> Use infant formula only on the advice of a healthcare professional. ':'')+x.w;
+  document.getElementById('mb').href=x.u;M.classList.add('on');document.body.style.overflow='hidden'});
+function closeM(){M.classList.remove('on');document.body.style.overflow=''}
+document.getElementById('mx').onclick=closeM;M.addEventListener('click',e=>{if(e.target===M)closeM()});addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});
+// faq
+const F=[
+ ['Do I buy directly from MMama Sharing?','No. We share handpicked products, and you buy directly from the seller on Shopee. Payment, delivery and returns are handled by Shopee and the seller.'],
+ ['Are these affiliate links?','Some links are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you. It helps us keep sharing.'],
+ ['Are the prices always up to date?','Prices and promotions are set by Shopee sellers and can change at any time. Always check the final price in the Shopee app before you pay.'],
+ ['What does "Best value" mean?','For multi-packs, we divide the price by the number of tins so you can compare. "Best value" marks the lowest price per tin within that product.'],
+ ['Why do some products show an expiry date?','When the seller lists an expiry date, we show it so you know the stock is fresh. Always check the date on the item when it arrives.'],
+ ['Which formula is right for my baby?','Breast milk is the best food for babies. Every child is different, so please ask your doctor, paediatrician or a healthcare professional before choosing or switching formula, especially for allergy, intolerance or reflux.'],
+ ['Will you add more categories?','Yes! Home & Living, Beauty, Fashion, Kitchen, Trending finds and Deals are coming soon.']
+];
+document.getElementById('fl').innerHTML=F.map(([q,a])=>`<details class="rv"><summary>${q}<i>+</i></summary><p>${a}</p></details>`).join('');
+const ld={"@context":"https://schema.org","@type":"FAQPage","mainEntity":F.map(([q,a])=>({"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}}))};
+const sc=document.createElement('script');sc.type='application/ld+json';sc.textContent=JSON.stringify(ld);document.head.appendChild(sc);
+// announcement rotate
+const as=[...document.querySelectorAll('.ann span')];let ai=0;setInterval(()=>{as[ai].classList.remove('on');ai=(ai+1)%as.length;as[ai].classList.add('on')},3500);
+const menu=document.getElementById('menu');document.getElementById('yr').textContent=new Date().getFullYear();
+apply();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const sib=[...e.target.parentElement.children].filter(c=>c.classList.contains('rv'));
+  e.target.style.transitionDelay=(Math.max(sib.indexOf(e.target),0)%4)*.08+'s';e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
