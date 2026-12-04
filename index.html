@@ -285,7 +285,8 @@ const P=[
  {n:'NANKID OPTIPRO Step 4 1.2kg',s:'4',age:'4+ years',p:93.95,o:105.50,tins:1,g:'s4',exp:'Sep 2026',u:'https://s.shopee.com.my/5fp5LNex8s',f:['Optimised protein (not hydrolysed)','Probiotic, DHA/ARA, 0% added sucrose'],w:'Contains lactose.'},
  {n:'NANKID OPTIPRO Step 4 (1.2kg × 3)',s:'4',age:'4+ years',p:279.13,o:316.50,tins:3,g:'s4',u:'https://s.shopee.com.my/7ptZvJcFNY',f:['Three-pack of NANKID OPTIPRO Step 4'],w:'Contains lactose.'},
  {n:'NANKID OPTIPRO Step 4 (1.2kg × 6)',s:'4',age:'4+ years',p:578.88,o:633.00,tins:6,g:'s4',u:'https://s.shopee.com.my/7ptZvJcFNY',f:['Six-pack of NANKID OPTIPRO Step 4'],w:'Contains lactose.'},
- {n:'Gulicola 20pcs Milk Storage Bags',s:'acc',age:'All ages',p:6.86,o:13.33,u:'https://s.shopee.com.my/2gBTmi4Qc9',f:['BPA-free, gamma-sterilised','Leak-proof seal, 50g each'],w:'Single-use. Handle carefully: bags can be punctured or crushed.'}
+ {n:'Gulicola 20pcs Milk Storage Bags',s:'acc',age:'All ages',p:6.86,o:13.33,u:'https://s.shopee.com.my/2gBTmi4Qc9',f:['BPA-free, gamma-sterilised','Leak-proof seal, 50g each'],w:'Single-use. Handle carefully: bags can be punctured or crushed.'},
+ {n:'Disposable Baby Underpad (Changing Pad)',s:'acc',age:'All ages',p:0.35,o:0.77,pre:'From ',suf:' / pc',u:'https://s.shopee.com.my/BVtDjo8rl',f:['Super absorbent, breathable, waterproof backing','3 sizes: 33×45, 60×60, 60×90 cm','Use for nappy changes, cot or bed protection, or pets','Minimum order 20 pcs; price varies by size'],w:'Single-use. Never leave your baby unattended on a changing surface.'}
 ];
 // best value per tin within each product group
 const best={};P.forEach(x=>{if(x.g){const per=x.p/x.tins;if(!best[x.g]||per<best[x.g])best[x.g]=per}});
@@ -299,7 +300,7 @@ document.getElementById('grid').innerHTML=P.map((x,i)=>{
   return `<article class="prod rv" data-s="${x.s}" data-i="${i}" data-n="${x.n.toLowerCase()}">
    <div class="ph" data-i="${i}"><img src="assets/p/${String(i+1).padStart(2,'0')}.webp" alt="${x.n}" loading="lazy"><div class="badges">${b}</div></div>
    <h3>${x.n}</h3><div class="meta">${x.age}</div>
-   <div class="pr"><b>${rm(x.p)}</b>${x.o&&!isInfant(x)?`<s>${rm(x.o)}</s>`:''}</div>
+   <div class="pr"><b>${x.pre||''}${rm(x.p)}${x.suf||''}</b>${x.o&&!isInfant(x)?`<s>${rm(x.o)}</s>`:''}</div>
    ${per?`<div class="unit">${rm(per)} per tin</div>`:''}
    <a class="buy" href="${x.u}" target="_blank" rel="noopener sponsored">Buy on Shopee</a></article>`}).join('');
 // filtering
@@ -319,7 +320,7 @@ document.getElementById('grid').addEventListener('click',e=>{const t=e.target.cl
   document.getElementById('mi').src=`assets/p/${String(i+1).padStart(2,'0')}.webp`;document.getElementById('mi').alt=x.n;
   document.getElementById('mk').textContent=x.age+(x.exp?` · Exp ${x.exp} & later`:'');
   document.getElementById('mt').textContent=x.n;
-  document.getElementById('mp').innerHTML=`<b>${rm(x.p)}</b>`+(x.o&&!isInfant(x)?`<s>${rm(x.o)}</s>`:'');
+  document.getElementById('mp').innerHTML=`<b>${x.pre||''}${rm(x.p)}${x.suf||''}</b>`+(x.o&&!isInfant(x)?`<s>${rm(x.o)}</s>`:'');
   document.getElementById('mu').textContent=x.g&&x.tins>1?`${rm(x.p/x.tins)} per tin`:'';
   document.getElementById('ml').innerHTML=x.f.map(s=>`<li>${s}</li>`).join('');
   document.getElementById('mw').innerHTML=(isInfant(x)?'<b>Breast milk is the best food for babies.</b> Use infant formula only on the advice of a healthcare professional. ':'')+x.w;
