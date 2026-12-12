@@ -1,6 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>if(/[?&]d=/.test(location.search))document.documentElement.classList.add("mz-wait")</script><style>.mz-wait body{opacity:0}
+/* languages, effects (fx.js) */
+.lang{display:flex;flex:none;border:1px solid var(--line);border-radius:999px;padding:2px;font:700 .68rem 'Lato';letter-spacing:.06em;margin:0 12px}
+.lang button{background:none;border:0;padding:5px 9px;border-radius:999px;cursor:pointer;color:var(--muted)}
+.lang button.on{background:var(--tau);color:#fff}
+@media (max-width:1180px){.lang{margin-left:auto}}
+.logo small{display:block;font-size:.62em;letter-spacing:.14em;color:var(--muted)}
+.kt .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}.kt .wi{display:inline-block}
+.hero{position:relative}
+#bubbles{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.hero .wrap{position:relative;z-index:2}
+.hero .blob{position:absolute;width:76%;left:12%;bottom:6%;z-index:0;overflow:visible}
+.hero .blob path{fill:var(--sand2)}
+.fx .hero .ph::before{display:none}
+.hero .ph img{z-index:1}
+.veil{position:absolute;inset:0;z-index:5;background:#fff;clip-path:circle(0% at 70% 60%);pointer-events:none}
+.fx .prod.pop{opacity:0;transform:translateY(30px) scale(.86)}
+.fx .prod.pop.popped{opacity:1;transform:none;transition:opacity .5s ease,transform .7s cubic-bezier(.34,1.56,.64,1)}
+.how .hgrid > div{transition:background .4s,box-shadow .4s,transform .4s}
+.fx .how .hgrid > div.on{box-shadow:0 0 0 2px var(--tau);transform:translateY(-6px)}
+@media (min-width:1001px){
+  .fx .cols{height:100vh;padding:0;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+  .fx .cgrid{display:flex;width:max-content;gap:22px;padding:0 4vw}
+  .fx .ctile{width:300px;flex:none}
+}
+footer{position:relative;overflow:hidden;padding-top:110px}
+footer .wave{position:absolute;top:-1px;left:0;width:100%;height:90px;transform:scaleY(-1)}
+footer .wave path{fill:#fff}
+#hearts{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+footer .wrap{position:relative;z-index:1}
+</style>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MMama Sharing | Handpicked Shopee Finds for Busy Mums in Malaysia</title>
@@ -181,34 +212,38 @@ footer a:hover{color:var(--tau2)}
       <li><a href="#shop" data-go="care">Baby Care</a></li><li><a href="#shop" data-go="wear">Baby Wear</a></li><li><a href="#shop" data-go="acc">Accessories</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
+    <div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="ms">BM</button><button data-l="zh">中文</button></div>
     <label class="srch"><span aria-hidden="true">⌕</span><input id="q" type="search" placeholder="Search e.g. NANKID" aria-label="Search products"></label>
     <button class="burger" aria-label="Menu" onclick="menu.classList.toggle('open')">☰</button>
   </div>
 </header>
 
 <main>
-<section class="hero">
+<section class="hero" id="hero">
+  <canvas id="bubbles" aria-hidden="true"></canvas>
   <div class="wrap hero-grid">
     <div class="txt">
       <div class="kick rv">Handpicked Shopee finds</div>
-      <h1 class="rv">Smart finds for<br>busy mummies</h1>
+      <h1 class="kt" id="heroH" data-ms="Pilihan bijak untuk<br>ibu yang sibuk" data-zh="为忙碌妈妈<br>精选好物">Smart finds for<br>busy mummies</h1>
       <p class="rv">We search, compare and share the good stuff, so you can shop without endless scrolling. Ratings, expiry dates and best value per tin, all in one place.</p>
       <a class="btn rv" href="#shop">Shop the finds</a>
     </div>
-    <div class="ph">
-      <img src="assets/hero.webp" alt="Mother and child shopping online together">
-      <div class="stickers" aria-hidden="true"><span class="stk s1">⭐ Top rated</span><span class="stk s2">📅 Expiry checked</span><span class="stk s3">💰 Best value / tin</span></div>
+    <div class="ph" id="heroPh">
+      <svg class="blob" viewBox="0 0 200 200" aria-hidden="true"><path id="blobPath"/></svg>
+      <img id="heroImg" src="assets/hero.webp" alt="Mother and child shopping online together">
+      <div class="stickers" aria-hidden="true" id="stickers"><span class="stk s1">⭐ Top rated</span><span class="stk s2">📅 Expiry checked</span><span class="stk s3">💰 Best value / tin</span></div>
     </div>
   </div>
+  <div class="veil" id="veil" aria-hidden="true"></div>
 </section>
 
 <div class="trust" aria-hidden="true"><div class="t"><span>Smart Finds</span><span>Great Deals</span><span>Happy Mummies</span><span>Top Rated</span><span>Checked Expiry</span><span>Shop on Shopee</span><span>Smart Finds</span><span>Great Deals</span><span>Happy Mummies</span><span>Top Rated</span><span>Checked Expiry</span><span>Shop on Shopee</span></div></div>
 
-<section class="cols">
+<section class="cols" id="cols">
   <div class="wrap">
-    <h2 class="rv">Shop by category</h2>
+    <h2 class="kt" id="colsH">Shop by category</h2>
     <p class="sub rv">Pick a stage or category to see what fits.</p>
-    <div class="cgrid">
+    <div class="cgrid" id="cgrid">
       <div class="ctile rv" data-go="0-12"><img src="assets/p/01.webp" alt="" loading="lazy"><span class="age">0–12 months</span><span class="lab">Shop infant</span></div>
       <div class="ctile rv" data-go="1"><img src="assets/p/07.webp" alt="" loading="lazy"><span class="age">1+ years</span><span class="lab">Shop growing-up</span></div>
       <div class="ctile rv" data-go="4"><img src="assets/p/14.webp" alt="" loading="lazy"><span class="age">4+ years</span><span class="lab">Shop kids</span></div>
@@ -221,7 +256,7 @@ footer a:hover{color:var(--tau2)}
 
 <section class="shop" id="shop">
   <div class="wrap">
-    <h2 class="rv">Featured finds</h2>
+    <h2 class="kt" id="shopH">Featured finds</h2>
     <p class="sub rv">Tap a product for details. Prices are from Shopee and may change.</p>
     <div class="tabs" id="tabs" role="group" aria-label="Filter by stage">
       <button class="on" data-f="all">All</button>
@@ -238,10 +273,10 @@ footer a:hover{color:var(--tau2)}
   </div>
 </section>
 
-<section class="how">
+<section class="how" id="how">
   <div class="wrap">
-    <h2 class="rv">How MMama Sharing works</h2>
-    <div class="hgrid">
+    <h2 class="kt" id="howH">How MMama Sharing works</h2>
+    <div class="hgrid" id="hgrid">
       <div class="rv"><div class="ic">🔎</div><h3>We search</h3><p>We look through Shopee listings so you don't have to.</p></div>
       <div class="rv"><div class="ic">⭐</div><h3>We check</h3><p>Ratings, sales, expiry dates and price per tin, so you can compare quickly.</p></div>
       <div class="rv"><div class="ic">🛍️</div><h3>You shop</h3><p>Tap "Buy on Shopee" and check out safely in the Shopee app.</p></div>
@@ -259,10 +294,12 @@ footer a:hover{color:var(--tau2)}
 </section>
 </main>
 
-<footer>
+<footer id="foot">
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path id="wavePath"/></svg>
+  <canvas id="hearts" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="fg">
-      <div><h4>MMAMA SHARING</h4><p>Handpicked Shopee finds for busy mums: smart finds, great deals, happy mummies.</p></div>
+      <div><h4 class="kt" id="footH">MMAMA SHARING</h4><p>Handpicked Shopee finds for busy mums: smart finds, great deals, happy mummies.</p></div>
       <div><h4>Shop</h4><ul><li><a href="#shop" data-go="0-12">0–12 Months</a></li><li><a href="#shop" data-go="1">1+ Years</a></li><li><a href="#shop" data-go="4">4+ Years</a></li><li><a href="#shop" data-go="care">Baby Care</a></li><li><a href="#shop" data-go="wear">Baby Wear</a></li><li><a href="#shop" data-go="acc">Accessories</a></li></ul></div>
       <div><h4>Good to know</h4><p><b>Affiliate disclosure:</b> some links are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you. Prices and stock are set by Shopee sellers and may change.</p></div>
     </div>
@@ -382,5 +419,21 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
   e.target.style.transitionDelay=(Math.max(sib.indexOf(e.target),0)%4)*.08+'s';e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.1});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 </script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="fx-kit.js?v=5"></script>
+<script src="i18n.js?v=1"></script>
+<script src="fx.js?v=1"></script>
+<script>
+/* Midzone demo personaliser settings: open with ?d=<demo code> to show one prospect's details (see personalize.js) */
+window.MZ_DEMO = {
+  api: ["https://go.midzone.lifestyle/api/public/demo", "https://midzone-backoffice.pages.dev/api/public/demo"],
+  brands: ["MMama Sharing", "MMAMA SHARING"],
+  logoText: "header .logo",
+  logoTextStyle: "font-size:clamp(14px,3.4vw,20px);letter-spacing:.06em;line-height:1.15;max-width:min(46vw,360px);display:inline-block",
+  langButtons: '.lang button[data-l="{l}"]'
+};
+</script>
+<script src="personalize.js?v=7"></script>
 </body>
 </html>
